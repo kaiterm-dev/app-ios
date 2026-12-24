@@ -1,0 +1,9 @@
+*.ipa
+*.xcarchive
+.DS_Store
+.idea/
+.vscode/
+DerivedData/
+__pycache__/
+build/
+xcuserdata/
